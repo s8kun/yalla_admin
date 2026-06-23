@@ -34,7 +34,6 @@ yarn-error.log*
 .pnpm-debug.log*
 
 # env files (can opt-in for committing if needed)
-.env*
 !.env.example
 
 # vercel
@@ -53,3 +52,5 @@ next-env.d.ts
 # local database
 dev-server.err.log
 dev-server.out.log 
+
+
